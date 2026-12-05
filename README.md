@@ -1,101 +1,101 @@
-# DevPulse — Kişiselleştirilmiş Masaüstü Teknoloji Haber & Fırsat Widget'ı
+# DevPulse — Personalized Desktop Technology News & Opportunity Widget
 
-**DevPulse**, bilgisayar mühendisliği öğrencileri ve geliştiriciler için tasarlanmış; **Tauri 2 + React 19 + TypeScript (strict) + Tailwind CSS v4 + Rust + SQLite** tabanlı, hafif ve özelleştirilebilir bir **Windows 11 masaüstü widget'ıdır**.
+**DevPulse** is a lightweight, customizable **Windows 11 desktop widget** built with **Tauri 2, React 19, TypeScript (strict), Tailwind CSS v4, Rust, and SQLite**.
 
-Harici bir sunucu, Electron, bulut hesabı veya ücretli yapay zeka API'si gerektirmez; tamamen yerel olarak çalışır.
-
----
-
-## Özellikler
-
-- **29 Bilgisayar Mühendisliği Kategorisi:** Yapay Zeka, Makine Öğrenmesi, LLM, Bilgisayarlı Görü, Görüntü İşleme, Backend/Frontend/Full Stack, Yazılım Mühendisliği, Programlama Dilleri, Java & Spring Boot, Python, Veritabanları, Siber Güvenlik, Bulut Bilişim, DevOps, İşletim Sistemleri, Bilgisayar Ağları, Donanım, Gömülü Sistemler, Robotik, Mobil Geliştirme, Açık Kaynak, Bilimsel Araştırma, Yazılım Sürümleri, Teknoloji Sektörü, Hackathonlar, Yarışmalar ve Etkinlikler.
-- **Deterministik Kişiselleştirme:** İlk açılış kurulum sihirbazı, kategori öncelikleri (`Yüksek`/`Orta`/`Düşük`), takip edilen teknolojiler, özel anahtar kelimeler, kaynak takip/hariç tutma, kategori gizleme ve TR/EN dil tercihi.
-- **18 Canlı Doğrulanmış Haber Kaynağı + Özel RSS:** Hacker News, GitHub Blog, Google Developers, Microsoft Developer, Spring Blog, Hugging Face, InfoQ, arXiv CS, The Hacker News, DEV Community, Rust Blog, Kubernetes Blog, Webrazzi, Technopat, ShiftDelete.Net, Webtekno, DonanımHaber, Evrim Ağacı ve özel RSS/Atom ekleme.
-- **Türkiye Geneli & Uluslararası Hackathon Takibi:** EventRadar Türkiye (Coderspace, TechCareer.net, Komünite, Tech Istanbul vb.), GDG & GDG on Campus Türkiye (81 il, `country_code=TR`), Türkiye Hackathon Duyuruları RSS, Devpost, GDG Global ve DEV Challenges; Türkiye/Uluslararası, Online/Yüz Yüze, Öğrenci Dostu, İlgi Alanlarım ve Yaklaşan Son Başvuru filtreleri.
-- **Masaüstü Widget Davranışı:** Çerçevesiz, sürüklenebilir, yeniden boyutlandırılabilir, çoklu monitör uyumlu, son konum/boyutu hatırlayan pencere; Kompakt/Geniş mod, Normal / Her Zaman Üstte / Yalnızca Masaüstünde modları, Sistem Tepsisi (System Tray), isteğe bağlı Windows başlangıcı ve tek örnek (single-instance) kilidi.
-- **Güvenlik ve Düşük Kaynak Tüketimi:** HTML/XSS temizleme (`ammonia`), SSRF koruması, `http`/`https` protokol kısıtlaması, 5 MiB yanıt boyutu sınırı, koşullu HTTP (`ETag`/`Last-Modified`), uyarlanabilir aktif/boşta/uyku zamanlayıcısı ve boşta **%0 CPU** tüketimi.
+Designed for computer engineering students and developers, DevPulse aggregates verified international and Turkish technology news, research papers, hackathons, and developer events directly on your desktop — with zero Electron overhead, no separate backend server, no cloud accounts, and no paid AI APIs.
 
 ---
 
-## Kurulum
+## Key Features
 
-### Seçenek 1: Hazır Kurulum Dosyası (Son Kullanıcı — Önerilen)
-
-1. GitHub **Releases** sayfasından en son **`DevPulse_1.0.0_x64-setup.exe`** dosyasını indirin.
-2. Kurulum dosyasını çalıştırıp ileri adımlarını tamamlayın (Node.js, Rust veya IDE gerektirmez; Windows 11'de yerleşik Edge WebView2 Runtime'ı kullanır).
-3. Başlat menüsünden **DevPulse**'u açın ve ilk açılış ekranında ilgi alanlarınızı seçin.
-
-*(Taşınabilir/portable sürümü kullanıyorsanız `devpulse.exe` ve `WebView2Loader.dll` dosyalarının aynı klasörde bulunması gerekir.)*
+- **29 Computer Engineering Categories:** Artificial Intelligence, Machine Learning, LLMs, Computer Vision, Image Processing, Backend/Frontend/Full Stack, Software Engineering, Programming Languages, Java & Spring Boot, Python, Databases, Cybersecurity, Cloud Computing, DevOps, Operating Systems, Computer Networks, Hardware, Embedded Systems, Robotics, Mobile Development, Open Source, Scientific Research, Software Releases, Tech Industry, Hackathons, Competitions, and Developer Events.
+- **Deterministic Personalization (No AI/LLM Required):** First-launch onboarding wizard, interest priorities (`High` / `Medium` / `Low`), followed technologies, custom keywords, per-source Follow/Neutral/Exclude controls, hidden categories, and Turkish/English content filtering.
+- **18 Live-Verified News Sources + Custom RSS/Atom:** Hacker News, GitHub Blog, Google Developers, Microsoft Developer, Spring Blog, Hugging Face, InfoQ, arXiv CS, The Hacker News, DEV Community, Rust Blog, Kubernetes Blog, Webrazzi, Technopat, ShiftDelete.Net, Webtekno, DonanımHaber, and Evrim Ağacı — plus custom RSS/Atom feed support with live validation.
+- **Hackathon & Competition Tracking (Türkiye & International):** Automated feeds from EventRadar Türkiye (Coderspace, TechCareer.net, Komünite, Tech Istanbul, etc.), GDG & GDG on Campus Türkiye (nationwide `country_code=TR`), Turkish University & City Hackathon RSS, Devpost, GDG Global, and DEV Challenges — with filters for Türkiye, International, Online, In-Person, Student-Friendly, My Interests, and Upcoming Deadlines.
+- **Native Windows 11 Widget Behavior:** Frameless, draggable, resizable window with multi-monitor bounds validation and persisted geometry; Compact & Expanded modes; Normal, Always-on-Top, and Desktop-Only stacking modes; System Tray minimize/restore, optional Windows Startup launch, single-instance lock, and clean full exit.
+- **Security & Resource Efficiency:** Strict HTML/XSS sanitization (`ammonia`), SSRF host/IP protection, `http`/`https`-only URL enforcement, 5 MiB bounded feed reads, conditional HTTP (`ETag` / `Last-Modified`), adaptive active/idle/sleep-resume background scheduling, and **0.00% idle CPU** usage.
 
 ---
 
-### Seçenek 2: Kaynaktan Derleme ve Geliştirme
+## Installation
 
-#### Gereksinimler
+### Option 1: Prebuilt Windows Installer (Recommended)
+
+1. Download the latest **`DevPulse_1.0.0_x64-setup.exe`** installer from the GitHub **Releases** page.
+2. Run the installer and follow the prompts (no Node.js, Rust, or IDE required; uses the built-in Windows 11 Edge WebView2 Runtime).
+3. Launch **DevPulse** from the Start Menu and select your interests during first-launch onboarding.
+
+*(If you use the portable build, keep `devpulse.exe` and `WebView2Loader.dll` in the same folder.)*
+
+---
+
+### Option 2: Build from Source
+
+#### Prerequisites
 - **Windows 11** (x64)
-- **Node.js 20+** ve **npm**
-- **Rust** (`rustup` — `x86_64-pc-windows-msvc` + Visual Studio C++ Build Tools **veya** `x86_64-pc-windows-gnu` + MinGW-w64)
-- **Microsoft Edge WebView2 Runtime** (Windows 11'de varsayılan olarak kuruludur)
+- **Node.js 20+** and **npm**
+- **Rust** (`rustup` — `x86_64-pc-windows-msvc` + Visual Studio C++ Build Tools **or** `x86_64-pc-windows-gnu` + MinGW-w64)
+- **Microsoft Edge WebView2 Runtime** (preinstalled on Windows 11)
 
-#### Adımlar
+#### Setup & Development
 
 ```powershell
-# 1. Depoyu klonlayın
-git clone https://github.com/<kullanici-adin>/<repo-adin>.git
-cd <repo-adin>
+# 1. Clone the repository
+git clone https://github.com/<your-username>/<your-repo>.git
+cd <your-repo>
 
-# 2. Frontend bağımlılıklarını yükleyin
+# 2. Install frontend dependencies
 npm install
 
-# 3. Geliştirme modunda çalıştırın
+# 3. Run in development mode
 npm run tauri dev
 ```
 
-#### Test ve Üretim (Release) Derlemesi
+#### Testing & Production Release Build
 
 ```powershell
-# TypeScript tip kontrolü ve frontend derlemesi
+# TypeScript strict check & frontend build
 npm run build
 
-# Frontend birim testleri (Vitest)
+# Frontend unit tests (Vitest)
 npm test
 
-# Rust birim testleri
+# Rust unit tests
 cargo test --manifest-path src-tauri/Cargo.toml
 
-# Windows Release (.exe + NSIS kurulum paketi) derlemesi
+# Production Windows Release build (.exe + NSIS installer)
 npm run tauri build
 ```
 
-> **GNU / MinGW Notu:** `x86_64-pc-windows-gnu` hedefiyle derlerken `npm run tauri build -- --target x86_64-pc-windows-gnu` komutunu kullanın ve proje yolunda Türkçe/Unicode karakter varsa `CARGO_TARGET_DIR` değişkenini ASCII bir yola (ör. `C:\temp\devpulse-target`) ayarlayın.
+> **GNU / MinGW Build Note:** When compiling with `x86_64-pc-windows-gnu`, run `npm run tauri build -- --target x86_64-pc-windows-gnu`. If your workspace path contains non-ASCII characters, set `CARGO_TARGET_DIR` to an ASCII path (e.g., `C:\temp\devpulse-target`).
 
 ---
 
-## Proje Yapısı
+## Project Structure
 
 ```text
-├── src/                  # React 19 + TypeScript (strict) + Tailwind CSS v4 arayüz
+├── src/                  # React 19 + TypeScript (strict) + Tailwind CSS v4 frontend
 │   ├── components/       # TitleBar, NavBar, OnboardingModal, NewsFeed, EventsView, SavedView, SettingsView
-│   ├── lib/              # Tauri IPC sarmalayıcı ve TR/EN i18n sözlüğü
-│   ├── types/            # Katı tip tanımları ve 29 kategori meta verileri
-│   └── __tests__/        # Vitest birim testleri
-├── src-tauri/            # Tauri 2 + Rust arka plan motoru
+│   ├── lib/              # Typed Tauri IPC wrappers and TR/EN i18n dictionary
+│   ├── types/            # Strict domain models and 29-category metadata
+│   └── __tests__/        # Vitest unit tests
+├── src-tauri/            # Tauri 2 + Rust background engine
 │   ├── src/              # db, sources, fetcher, events, ranking, dedup, sanitizer, notifier, scheduler, window_manager, win_state
-│   └── capabilities/     # En az yetki prensipli Tauri 2 izinleri
-└── docs/                 # Kaynak yönetimi, performans ölçüm raporu ve bilinen sınırlamalar
+│   └── capabilities/     # Least-privilege Tauri 2 capabilities
+└── docs/                 # Source management, measured performance report, and known limitations
 ```
 
-## Klavye Kısayolları
+## Keyboard Shortcuts
 
-| Kısayol | İşlev |
+| Shortcut | Action |
 |---|---|
-| `Ctrl + R` | Haberleri ve hackathonları şimdi yenile |
-| `/` | Arama kutusuna odaklan |
-| `Escape` | Aramayı temizle |
-| `1` – `5` | Sekmeler arası geçiş (Sana Özel, Tüm Haberler, Hackathonlar, Kaydedilenler, Ayarlar) |
+| `Ctrl + R` | Refresh news and hackathons now |
+| `/` | Focus search input |
+| `Escape` | Clear search |
+| `1` – `5` | Switch tabs (For You, All News, Hackathons, Saved, Settings) |
 
-## Ek Dokümantasyon
+## Documentation
 
-- [Haber ve Etkinlik Kaynakları Yönetimi](docs/SOURCES.md)
-- [Performans Ölçüm Raporu](docs/PERFORMANCE_REPORT.md)
-- [Bilinen Sınırlamalar](docs/KNOWN_LIMITATIONS.md)
+- [News & Event Source Management](docs/SOURCES.md)
+- [Performance Measurement Report](docs/PERFORMANCE_REPORT.md)
+- [Known Limitations](docs/KNOWN_LIMITATIONS.md)
