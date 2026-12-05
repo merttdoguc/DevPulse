@@ -41,8 +41,8 @@ Designed for computer engineering students and developers, DevPulse aggregates v
 
 ```powershell
 # 1. Clone the repository
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/merttdoguc/DevPulse.git
+cd DevPulse
 
 # 2. Install frontend dependencies
 npm install
