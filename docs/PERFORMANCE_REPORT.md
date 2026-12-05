@@ -18,7 +18,7 @@ Bu rapordaki tüm sayısal değerler **tahmini değil**, doğrudan derlenmiş ü
 - **Aktif Senkronizasyon Private RAM:** `221.49 MB` → **`172.85 MB`** (-48.6 MB)
 - **Boşta (Idle) Private RAM:** `182.87 MB` → **`163.73 MB`** (-19.1 MB)
 - **Boşta CPU Kullanımı:** **`0.00%`** (T+45 sn ile T+50 sn arasında CPU süresi `8.609 sn` sabit)
-- **SQLite Veritabanı Boyutu:** `C:\Users\ASUS\AppData\Local\DevPulse\devpulse.db` (**360 KB**)
+- **SQLite Veritabanı Boyutu:** `%LOCALAPPDATA%\DevPulse\devpulse.db` (**360 KB**)
 - **Temiz Çıkış:** Kapatma sonrası kalan `devpulse` süreci: **0**
 
 > **Not:** WebView2'nin çoklu süreç (Browser, GPU, Network, Renderer, Utility) mimarisi nedeniyle Windows 11'de tüm alt süreçler dahil toplam Private Memory **163.73 MB** olarak ölçülmüştür (`additionalBrowserArgs` ile `--renderer-process-limit=1` ve `--js-flags=--max-old-space-size=64` uygulanarak 183 MB'den 163.7 MB'ye düşürülmüştür).
